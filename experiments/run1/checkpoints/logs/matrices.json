@@ -1,0 +1,17 @@
+{
+    "run_name": "run1_1699999999",
+    "timestamp": "2025-11-18T20:00:00+05:30",
+    "final": {
+        "epoch": 8,
+        "train_loss": 0.0234,
+        "val_loss": 0.0345,
+        "val_accuracy": 0.9887
+    },
+    "best": {
+        "epoch": 6,
+        "val_accuracy": 0.9899,
+        "checkpoint": "checkpoints/best.pt"
+    },
+    "history_file": "history.json",
+    "config_file": "config.json"
+}
